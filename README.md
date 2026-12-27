@@ -13,7 +13,7 @@
 </p>
 
 <!-- bio -->
-My name is Ash Culmsee (they/them) and I'm a 27 year old nonbinary 'woman' working with the Power Platform as a senior developer and trainer.
+My name is Ash Culmsee (they/them) and I'm a 28 year old nonbinary 'woman' working with the Power Platform as a senior developer and trainer.
 
 In three years, I went from a teenager with severe social anxiety and no interest in IT to an internationally-recognized app developer who creates cost-saving apps for household names.
 
